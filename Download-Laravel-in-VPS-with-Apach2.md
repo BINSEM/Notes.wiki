@@ -5,5 +5,6 @@
 `chmod -R 777 storage`
 
 ### 3 Finalize 
+`php artisan cache:clear`
 `a2enmode rewrite`
 `service apache2 restart`
