@@ -1,4 +1,4 @@
-### 1 download Laravel 
+* ### 1 download Laravel 
 `composer global require "laravel/installer"`
 
 ### 2 Permission Laravel Storage
