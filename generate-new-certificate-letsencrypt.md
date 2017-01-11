@@ -19,5 +19,5 @@ solution => `locale-gen fr_FR.UTF-8`
 
 #How To Secure Apache with Let's Encrypt on Ubuntu 16.04
 
-sudo apt-get update
-sudo apt-get install python-letsencrypt-apache
+'sudo apt-get update'
+'sudo apt-get install python-letsencrypt-apache'
