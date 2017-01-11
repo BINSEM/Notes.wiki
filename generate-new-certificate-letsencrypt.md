@@ -26,7 +26,6 @@ solution => `locale-gen fr_FR.UTF-8`
 
 ##Step 2 — Set Up the SSL Certificate
 
-``
 `sudo letsencrypt --apache -d example.com`
 
 If you want to install a single certificate that is valid for multiple domains or subdomains, you can pass them as additional parameters to the command. The first domain name in the list of parameters will be the base domain used by Let’s Encrypt to create the certificate, and for that reason we recommend that you pass the bare top-level domain name as first in the list, followed by any additional subdomains or aliases:
@@ -53,8 +52,6 @@ Unless you're more comfortable with ed or vim, press Enter to use nano, the defa
 
 Include the following content at the end of the crontab, all in one line:
 
-`crontab
-
-30 2 * * 1 /usr/bin/letsencrypt renew >> /var/log/le-renew.log`
+`30 2 * * 1 /usr/bin/letsencrypt renew >> /var/log/le-renew.log`
 
 Save and exit. This will create a new cron job that will execute the `letsencrypt-auto renew` command every Monday at 2:30 am. The output produced by the command will be piped to a log file located at `/var/log/le-renewal.log`.
