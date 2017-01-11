@@ -37,16 +37,17 @@ If you want to install a single certificate that is valid for multiple domains o
 `sudo crontab -e`
 
 You may be prompted to select an editor:
-`Output
-no crontab for root - using an empty one
 
-Select an editor.  To change later, run 'select-editor'.
-  1. /bin/ed
-  2. /bin/nano        <---- easiest
-  3. /usr/bin/vim.basic
-  4. /usr/bin/vim.tiny
+```Output```
+```no crontab for root - using an empty one```
 
-Choose 1-4 [2]:`
+```Select an editor.  To change later, run 'select-editor'.```
+  ```1. /bin/ed```
+  ```2. /bin/nano        <---- easiest```
+  ```3. /usr/bin/vim.basic```
+  ```4. /usr/bin/vim.tiny```
+
+```Choose 1-4 [2]:```
 
 Unless you're more comfortable with ed or vim, press Enter to use nano, the default.
 
