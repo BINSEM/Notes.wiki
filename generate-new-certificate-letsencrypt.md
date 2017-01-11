@@ -56,3 +56,5 @@ Include the following content at the end of the crontab, all in one line:
 `30 2 * * 1 /usr/bin/letsencrypt renew >> /var/log/le-renew.log`
 
 Save and exit. This will create a new cron job that will execute the `letsencrypt-auto renew` command every Monday at 2:30 am. The output produced by the command will be piped to a log file located at `/var/log/le-renewal.log`.
+
+### Ref: https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04
